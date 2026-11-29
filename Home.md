@@ -17,4 +17,7 @@ The pinned revision implements seeded derivative problem generation, independent
 - [Dataset build, evaluation, and releases](Dataset-Build-Evaluation-and-Releases)
 - [Curriculum, taxonomy, and rights](Curriculum-Taxonomy-and-Rights)
 
-[Repository README](https://github.com/rmems/AI-ML-SWE-synthetic-tutor/blob/d5d4d282a62f839bafd3d890a58a5a914ed1aca9/README.md)
+## References
+
+- [Repository README](https://github.com/rmems/AI-ML-SWE-synthetic-tutor/blob/d5d4d282a62f839bafd3d890a58a5a914ed1aca9/README.md)
+- [Devin DeepWiki workspace page](https://app.devin.ai/wiki/rmems/AI-ML-SWE-synthetic-tutor?branch=main) (Devin sign-in may be required).
